@@ -1,1 +1,10 @@
-Welcome to the sketch-hero wiki!
+Before:
+
+
+(image here)
+
+
+
+After: 
+
+(image here)
